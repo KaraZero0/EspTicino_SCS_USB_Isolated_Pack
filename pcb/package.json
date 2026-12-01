@@ -1,0 +1,21 @@
+{
+  "name": "espticino-scs-isolated-pcb",
+  "version": "2.0.0",
+  "description": "EspTicino v2 — BTicino MyHome SCS Isolated USB-C Bridge (Integrated ESP32-S3-WROOM-1-N8R2)",
+  "main": "index.tsx",
+  "scripts": {
+    "dev": "./node_modules/.bin/bun ./node_modules/.bin/tsci dev index.tsx",
+    "build": "./node_modules/.bin/bun ./node_modules/.bin/tsci build index.tsx --svgs --pcb-png",
+    "export:gerbers": "./node_modules/.bin/bun ./node_modules/.bin/tsci export index.tsx -f gerbers -o ../JLCPCB/EspTicino_v2_JLCPCB_Gerbers.zip",
+    "export:kicad": "./node_modules/.bin/bun ./node_modules/.bin/tsci export index.tsx -f kicad_zip -o ../JLCPCB/EspTicino_v2_KiCad.zip",
+    "check:shorts": "./node_modules/.bin/bun ./node_modules/.bin/tsci check shorts index.tsx",
+    "check:placement": "./node_modules/.bin/bun ./node_modules/.bin/tsci check placement index.tsx",
+    "check:netlist": "./node_modules/.bin/bun ./node_modules/.bin/tsci check netlist index.tsx"
+  },
+  "dependencies": {
+    "tscircuit": "^0.0.3306"
+  },
+  "devDependencies": {
+    "bun": "^1.4.5"
+  }
+}

@@ -1,0 +1,15 @@
+# Node / tscircuit dependencies & caches
+**/node_modules/
+pcb/.tscircuit/
+pcb/.tscircuit-build-history/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# PlatformIO build artifacts
+.pio/
+
+# OS / editor noise
+.DS_Store
+*.swp
